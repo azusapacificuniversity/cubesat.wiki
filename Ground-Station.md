@@ -6,10 +6,15 @@ Our ground station is currently on the roof of Segerstrom and is being built.
 
 The architecture of our ground station is as follows:
 
-```mmd
-  graph TD;
-      A-->B;
-      A-->C;
-      B-->D;
-      C-->D;
+Here is a simple flow chart:
+
+```mermaid
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
 ```
+
+## Software
+
