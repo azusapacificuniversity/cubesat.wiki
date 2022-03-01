@@ -17,4 +17,7 @@ graph TD;
 ```
 
 ## Software
+### Mac Pro
+The Mac Pro runs [MacDoppler](https://www.dogparksoftware.com/MacDoppler.html) satellite tracking software to control the transmit antenna's rotators.
 
+### Raspberry Pi's
