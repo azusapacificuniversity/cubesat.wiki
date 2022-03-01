@@ -7,6 +7,9 @@ Our ground station is currently on the roof of Segerstrom and is being built.
 The architecture of our ground station is as follows:
 
 ```mermaid
-flowchart TD
-    A --> B;
+  graph TD;
+      A-->B;
+      A-->C;
+      B-->D;
+      C-->D;
 ```
