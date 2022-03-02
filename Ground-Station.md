@@ -6,15 +6,11 @@ The architecture of our ground station is as follows:
 
 Here is a simple flow chart:
 
-```mermaid
-graph TD;
-    A-->B;
-    A-->C;
-    B-->D;
-    C-->D;
-```
+![Antenna B](https://github.com/azusapacificuniversity/cubesat/blob/master/Ground%20Station%2C%20Antenna%20A.jpg)
 
-# Software
+![Antenna A](https://github.com/azusapacificuniversity/cubesat/blob/master/Ground%20Station%2C%20Antenna%20B.jpg)
+
+## Software
 ## Mac Pro
 The Mac Pro runs [MacDoppler](https://www.dogparksoftware.com/MacDoppler.html) satellite tracking software to control the transmit antenna's rotators.
 ### MacDoppler
