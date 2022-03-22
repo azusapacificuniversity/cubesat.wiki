@@ -10,7 +10,7 @@ Here is a simple flow chart:
 
 ![Antenna A](https://github.com/azusapacificuniversity/cubesat/blob/master/Ground%20Station%2C%20Antenna%20B.jpg)
 
-## Software
+# Software
 ## Mac Pro
 The Mac Pro runs [MacDoppler](https://www.dogparksoftware.com/MacDoppler.html) satellite tracking software to control the transmit antenna's rotators.
 ### MacDoppler
