@@ -32,3 +32,11 @@ On MacDoppler, ensure the `Rotator` preferences are set to the following:
 
 ## Raspberry Pi
 The Raspberry Pi's run a collection of software including FoxTelem, SatNogs, and Ansible.
+
+Pi 4 is running 64-bit Raspberry Pi OS based on Debian Bullseye, and Pi's 1, 2, and 3 are running 64-bit Raspberry Pi OS based on Debian Buster.
+
+### Ansible
+Pi 4 has the main installation of Ansible, and has a collection of useful scripts inside the `~/ansible` directory, most notably an apt-upgrade script that performs `sudo apt update && sudo apt upgrade && sudo apt autoremove`, as well as checks if a restart is required and performs it if so.
+
+### SatNogs
+Pi 2 has SatNogs installed, configured, and running via Ansible.  The main 
