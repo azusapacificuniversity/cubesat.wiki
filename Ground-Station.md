@@ -39,4 +39,17 @@ Pi 4 is running 64-bit Raspberry Pi OS based on Debian Bullseye, and Pi's 1, 2, 
 Pi 4 has the main installation of Ansible, and has a collection of useful scripts inside the `~/ansible` directory, most notably an apt-upgrade script that performs `sudo apt update && sudo apt upgrade && sudo apt autoremove`, as well as checks if a restart is required and performs it if so.
 
 ### SatNogs
-Pi 2 has SatNogs installed, configured, and running via Ansible.  The main 
+Pi 2 has SatNogs installed, configured, and running via Ansible.  To view, modify, or backup the configuration, run `sudo satnogs-setup`.  SatNogs is automatically configured to run at startup. You can verify that it is running by logging into the SatNogs Network dashboard and checking if our ground station was "last seen" within the last few minutes.
+
+The configuration should be as follows:
+| Key | Value |
+| ------ | ------ |
+| SATNOGS_API_TOKEN | get_this_from_dashboard |
+| SATNOGS_STATION_ID | 2560 |
+| SATNOGS_STATION_LAT | 34.1338 |
+| SATNOGS_STATION_LON | -117.8951 |
+| SATNOGS_STATION_ELEV | 203 |
+| SATNOGS_SOAPY_RX_DEVICE | fcdpp |
+| SATNOGS_RX_SAMP_RATE | 192000 |
+| SATNOGS_ANTENNA | eggbeater |
+
